@@ -319,6 +319,12 @@
                 "status": "closed"
             },
             {
+                "date": "2026-12-30",
+                "name": "Final Trading Session",
+                "status": "early-close",
+                "closeTime": "14:00"
+            },
+            {
                 "date": "2026-12-31",
                 "name": "New Year's Eve",
                 "status": "closed"
@@ -1484,6 +1490,57 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-02-15",
+                "name": "Family Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-05-24",
+                "name": "Victoria Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-07-01",
+                "name": "Canada Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-08-02",
+                "name": "Civic Holiday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-09-06",
+                "name": "Labour Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-10-11",
+                "name": "Thanksgiving Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "13:00"
+            },
+            {
+                "date": "2027-12-27",
+                "name": "Christmas Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-28",
+                "name": "Boxing Day (Observed)",
+                "status": "closed"
             }
         ],
         "lse": [
@@ -1545,6 +1602,28 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
             }
         ],
         "xetra": [
@@ -1631,6 +1710,28 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
             }
         ],
         "euronext-brussels": [
@@ -1638,6 +1739,28 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
             }
         ],
         "bme": [
@@ -1645,12 +1768,44 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "14:00"
             }
         ],
         "borsa-italiana": [
             {
                 "date": "2027-01-01",
                 "name": "New Year's Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
                 "status": "closed"
             }
         ],
@@ -1909,6 +2064,47 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-03-24",
+                "name": "Holy Wednesday",
+                "status": "early-close",
+                "closeTime": "13:00"
+            },
+            {
+                "date": "2027-03-25",
+                "name": "Maundy Thursday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-05-06",
+                "name": "Ascension Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-05-17",
+                "name": "Whit Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "closed"
             }
         ],
         "euronext-dublin": [
@@ -1916,12 +2112,139 @@
                 "date": "2027-01-01",
                 "name": "New Year's Day",
                 "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-05-03",
+                "name": "May Bank Holiday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "12:30"
+            },
+            {
+                "date": "2027-12-27",
+                "name": "Christmas Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-28",
+                "name": "St Stephen's Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "12:30"
             }
         ],
         "twse": [
             {
                 "date": "2027-01-01",
                 "name": "New Year's Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-02",
+                "name": "Lunar New Year - No Trading",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-03",
+                "name": "Lunar New Year - No Trading",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-04",
+                "name": "Lunar New Year Holiday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-05",
+                "name": "Lunar New Year's Eve",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-08",
+                "name": "Lunar New Year",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-09",
+                "name": "Lunar New Year (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-02-10",
+                "name": "Lunar New Year (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-01",
+                "name": "Peace Memorial Day (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-04-05",
+                "name": "Children's Day/Tomb-Sweeping Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-04-06",
+                "name": "Children's Day (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-04-30",
+                "name": "Labor Day (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-06-09",
+                "name": "Dragon Boat Festival",
+                "status": "closed"
+            },
+            {
+                "date": "2027-09-15",
+                "name": "Mid-Autumn Festival",
+                "status": "closed"
+            },
+            {
+                "date": "2027-09-28",
+                "name": "Teachers' Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-10-11",
+                "name": "National Day (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-10-25",
+                "name": "Taiwan Restoration Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Constitution Day (Adjusted)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Day (Adjusted)",
                 "status": "closed"
             }
         ],
@@ -2201,6 +2524,12 @@
                 "status": "closed"
             },
             {
+                "date": "2027-02-05",
+                "name": "Lunar New Year Eve",
+                "status": "early-close",
+                "closeTime": "12:00"
+            },
+            {
                 "date": "2027-02-08",
                 "name": "Lunar New Year (Observed)",
                 "status": "closed"
@@ -2234,6 +2563,18 @@
                 "date": "2027-10-28",
                 "name": "Deepavali",
                 "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "12:00"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "12:00"
             }
         ],
         "asx": [
@@ -2293,8 +2634,65 @@
             },
             {
                 "date": "2027-01-04",
-                "name": "Day after New Year's Day (Observed)",
+                "name": "Day After New Year's Day (Observed)",
                 "status": "closed"
+            },
+            {
+                "date": "2027-02-08",
+                "name": "Waitangi Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-26",
+                "name": "Good Friday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-03-29",
+                "name": "Easter Monday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-04-26",
+                "name": "ANZAC Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-06-07",
+                "name": "King's Birthday",
+                "status": "closed"
+            },
+            {
+                "date": "2027-06-25",
+                "name": "Matariki",
+                "status": "closed"
+            },
+            {
+                "date": "2027-10-25",
+                "name": "Labour Day",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-24",
+                "name": "Christmas Eve",
+                "status": "early-close",
+                "closeTime": "13:30"
+            },
+            {
+                "date": "2027-12-27",
+                "name": "Christmas Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-28",
+                "name": "Boxing Day (Observed)",
+                "status": "closed"
+            },
+            {
+                "date": "2027-12-31",
+                "name": "New Year's Eve",
+                "status": "early-close",
+                "closeTime": "13:30"
             }
         ]
     }

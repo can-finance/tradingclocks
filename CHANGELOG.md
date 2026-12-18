@@ -6,6 +6,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ## [Unreleased]
 
+## [0.4.2] - 2026-12-18
+
+### Added
+
+- **2027 holiday calendars for every remaining exchange**: Toronto, Euronext
+  (Paris, Amsterdam, Brussels, Dublin), Oslo, Madrid, Milan, Taiwan, and New
+  Zealand, plus Singapore's half days. Paris, Amsterdam, Brussels and Milan
+  still await their official half-day closing times.
+
 ## [0.4.1] - 2026-10-26
 
 ### Added

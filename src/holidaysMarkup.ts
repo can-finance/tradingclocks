@@ -24,7 +24,18 @@ export type UpdateStatus = 'confirmed' | 'partial' | 'pending';
 const UPDATE_STATUS: Record<number, Partial<Record<string, UpdateStatus>>> = {
     2027: {
         nyse: 'confirmed',
+        tsx: 'confirmed',
         lse: 'confirmed',
+        // Half days are published but Euronext's end-of-year appendix with their
+        // times isn't; 14:00 carries over from 2026 until it is
+        'euronext-paris': 'partial',
+        'euronext-amsterdam': 'partial',
+        'euronext-brussels': 'partial',
+        'euronext-dublin': 'confirmed',
+        'oslo-bors': 'confirmed',
+        bme: 'confirmed',
+        // Dec 24/31 are half days with no published time, so they're left out
+        'borsa-italiana': 'partial',
         xetra: 'confirmed',
         six: 'confirmed',
         gpw: 'confirmed',
@@ -36,8 +47,9 @@ const UPDATE_STATUS: Record<number, Partial<Record<string, UpdateStatus>>> = {
         tse: 'confirmed',
         hkex: 'confirmed',
         asx: 'confirmed',
-        sgx: 'partial',
-        nzx: 'partial',
+        twse: 'confirmed',
+        sgx: 'confirmed',
+        nzx: 'confirmed',
     },
 };
 
